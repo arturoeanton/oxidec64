@@ -1,0 +1,9 @@
+[package]
+name = "oxide-video"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+pixels = { workspace = true } # Backend gráfico eficiente (usa Metal en Mac, Vulkan/DX en PC)
+winit = { workspace = true }  # Manejo de ventana y eventos de OS
+log = { workspace = true }    # Log para errores de video

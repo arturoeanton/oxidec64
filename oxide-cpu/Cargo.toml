@@ -1,0 +1,9 @@
+[package]
+name = "oxide-cpu"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Usamos la versión definida en el workspace
+bitflags = { workspace = true } 
+log = { workspace = true }

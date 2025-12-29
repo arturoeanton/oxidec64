@@ -1,0 +1,10 @@
+[package]
+name = "oxide-mem"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+log = { workspace = true }
+oxide-cpu = { workspace = true }
+oxide-vic = { workspace = true }
+oxide-input = { workspace = true }

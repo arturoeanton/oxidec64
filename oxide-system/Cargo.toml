@@ -1,0 +1,22 @@
+[package]
+name = "oxide-system"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Componentes internos
+oxide-cpu = { workspace = true }
+oxide-mem = { workspace = true }
+oxide-vic = { workspace = true }
+oxide-input = { workspace = true }
+oxide-video = { workspace = true }
+
+# Utilidades generales
+log = { workspace = true }
+env_logger = "0.10"          # Para ver logs en la consola
+anyhow = "1.0"               # Manejo de errores simplificado
+winit = { workspace = true }
+# CLI Argument Parser
+[dependencies.clap]
+version = "4.4"
+features = ["derive"]

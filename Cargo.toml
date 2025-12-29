@@ -1,0 +1,30 @@
+# Archivo: oxidec64/Cargo.toml
+
+[workspace]
+resolver = "2"
+
+members = [
+    "oxide-cpu",
+    "oxide-mem",
+    "oxide-vic",
+    "oxide-input",
+    "oxide-video",
+    "oxide-system",
+]
+
+# ESTO ES ORO: Gestión centralizada de dependencias.
+# Aquí defines las versiones UNA sola vez y todos los hijos las heredan.
+[workspace.dependencies]
+# Tus crates internos
+oxide-cpu = { path = "./oxide-cpu" }
+oxide-mem = { path = "./oxide-mem" }
+oxide-vic = { path = "./oxide-vic" }
+oxide-input = { path = "./oxide-input" }
+oxide-video = { path = "./oxide-video" }
+
+# Dependencias externas comunes (Versiones sugeridas)
+rand = "0.8"
+bitflags = "2.4"
+log = "0.4"
+pixels = "0.13"
+winit = "0.28"
